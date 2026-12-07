@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz: Você realmente conhece esse neneim aqui ?</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="container">
+<header>
+  <h1>Você realmente conhece esse neneim aqui ?</h1>
+  <p>Responda às 10 perguntas e descubra o quanto você sabe sobre mim.</p>
+</header>
+
+<section class="card" id="quiz">
+  <div class="progress-label"><span id="counter">Pergunta 1 de 10</span><span id="percent">0%</span></div>
+  <div class="progress-wrap"><div id="progress"></div></div>
+  <div class="question-number" id="questionNumber">PERGUNTA 01</div>
+  <h2 id="questionText"></h2>
+  <div class="photo-area">
+    <img id="questionPhoto" alt="Foto da pergunta">
+    <div class="photo-placeholder" id="photoPlaceholder"><span class="symbol">📷</span>Espaço reservado para adicionar uma foto</div>
+  </div>
+  <div class="answers" id="answers"></div>
+  <div class="controls">
+    <button class="secondary" id="backBtn" disabled>Voltar</button>
+    <button class="primary" id="nextBtn" disabled>Próxima pergunta</button>
+  </div>
+</section>
+
+<section class="card result" id="result">
+  <div class="result-art" id="resultArt">🏆</div>
+  <img id="resultPhoto" alt="Imagem do resultado">
+  <h2 id="resultTitle"></h2>
+  <p id="resultMessage"></p>
+  <div class="score" id="finalScore"></div>
+  <button class="primary" id="restartBtn">Refazer o quiz</button>
+</section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

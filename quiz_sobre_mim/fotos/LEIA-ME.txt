@@ -1,0 +1,1 @@
+Coloque suas fotos JPG, PNG ou WebP nesta pasta. No script.js, preencha o campo foto de cada pergunta, por exemplo: foto:"fotos/pergunta01.jpg". Para os resultados, preencha high, mid e low em resultImages.
